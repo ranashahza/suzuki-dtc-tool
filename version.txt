@@ -1,0 +1,3 @@
+48
+https://raw.githubusercontent.com/ranashahza/suzuki-dtc-tool/main/Suzuki_DTC_Tool.exe
+4e45c28e196318894bb8b9d3c4e403eb
