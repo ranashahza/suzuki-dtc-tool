@@ -1,3 +1,3 @@
-59
-https://raw.githubusercontent.com/ranashahza/suzuki-dtc-tool/main/Suzuki_DTC_Tool_v59.exe
-0843b073a2986624fd447b1db2ed4233
+60
+https://raw.githubusercontent.com/ranashahza/suzuki-dtc-tool/main/Suzuki_DTC_Tool_v60.exe
+caaa3052dc876a2ac41f71143a0e99dd
