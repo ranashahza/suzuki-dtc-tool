@@ -1,3 +1,9 @@
-62
-https://raw.githubusercontent.com/ranashahza/suzuki-dtc-tool/main/Suzuki_DTC_Tool_v62.exe
-e22d676d333ae4a9bc9d1a8837d6cdc9
+63
+https://raw.githubusercontent.com/ranashahza/suzuki-dtc-tool/main/Suzuki_DTC_Tool_v63.exe
+23b0b71c785ebecfb1a59c01e1782a1f
+- Suzuki DTC Tool v63
+- New hardware PC ID (motherboard + disk + network)
+- Reinstalling Windows will not change your PC ID or key
+- Changing one part (disk, network or motherboard) keeps the same key working
+- Your old key will keep working
+- Internet connection required
